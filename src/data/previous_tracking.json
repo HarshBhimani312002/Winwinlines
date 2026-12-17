@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "1.0",
+  "requestId": "00000000-0000-4000-8000-000000000099",
+  "generatedAt": "2026-12-10T06:05:00.000Z",
+  "container": {
+    "number": "DEMO1234567",
+    "size": "40",
+    "equipmentType": "dry",
+    "brand": "winwin"
+  },
+  "currentShipment": {
+    "reference": "435619cc8a68fef5e3c07c78",
+    "flow": "local_export",
+    "status": "in_progress",
+    "route": [
+      {
+        "role": "origin",
+        "name": "Mundra"
+      }
+    ],
+    "blNumber": null,
+    "latestRecordedStage": {
+      "code": "SENT_TO_SHIPPER",
+      "label": "Sent to Shipper",
+      "actualDate": "2026-12-08"
+    },
+    "stages": [
+      {
+        "id": "ed3936a14db4fd36f3023fb8",
+        "code": "SENT_TO_SHIPPER",
+        "label": "Sent to Shipper",
+        "state": "recorded",
+        "actualDate": "2026-12-08",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "c7a89a74f2c7fc5a7896f034",
+        "code": "GATE_IN",
+        "label": "Gate-In",
+        "state": "pending",
+        "actualDate": null,
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "7fc10be498687e7cb93781fd",
+        "code": "SHIPPED_ON_BOARD",
+        "label": "Shipped on Board",
+        "state": "pending",
+        "actualDate": null,
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "8788d9e1fefe96d3636dfbdc",
+        "code": "FULL_DISCHARGE",
+        "label": "Full Discharge",
+        "state": "pending",
+        "actualDate": null,
+        "location": null,
+        "port": null,
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "7ff2920ebb2a632853b9c910",
+        "code": "SENT_TO_CONSIGNEE",
+        "label": "Sent to Consignee",
+        "state": "pending",
+        "actualDate": null,
+        "location": null,
+        "port": null,
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "c40f122256d6fd3e5298e116",
+        "code": "EMPTY_AT_DEPOT",
+        "label": "Empty Available at Depot",
+        "state": "pending",
+        "actualDate": null,
+        "location": null,
+        "port": null,
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      }
+    ]
+  },
+  "previousShipment": {
+    "reference": "7a9e13504d36c13bfc22baf0",
+    "flow": "local_export",
+    "status": "completed",
+    "route": [
+      {
+        "role": "origin",
+        "name": "Mundra"
+      },
+      {
+        "role": "destination",
+        "name": "Jebel Ali"
+      }
+    ],
+    "latestRecordedStage": {
+      "code": "EMPTY_AT_DEPOT",
+      "label": "Empty Available at Depot",
+      "actualDate": "2026-12-07"
+    },
+    "stages": [
+      {
+        "id": "0ab75e09fbfce8ec72fed211",
+        "code": "SENT_TO_SHIPPER",
+        "label": "Sent to Shipper",
+        "state": "recorded",
+        "actualDate": "2026-12-01",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "8288dc5519c489d55e48f85b",
+        "code": "GATE_IN",
+        "label": "Gate-In",
+        "state": "recorded",
+        "actualDate": "2026-12-02",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "1d6a02164a13ebf129c480d1",
+        "code": "SHIPPED_ON_BOARD",
+        "label": "Shipped on Board",
+        "state": "recorded",
+        "actualDate": "2026-12-04",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": "DEMO OCEAN",
+        "voyage": "D101",
+        "estimate": null
+      },
+      {
+        "id": "cc95418930fa39923dfbe2b5",
+        "code": "FULL_DISCHARGE",
+        "label": "Full Discharge",
+        "state": "recorded",
+        "actualDate": "2026-12-05",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "5be8406a54107d1b8d518e50",
+        "code": "SENT_TO_CONSIGNEE",
+        "label": "Sent to Consignee",
+        "state": "recorded",
+        "actualDate": "2026-12-06",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "6fe1f940d20eaa00b01ccbd5",
+        "code": "EMPTY_AT_DEPOT",
+        "label": "Empty Available at Depot",
+        "state": "recorded",
+        "actualDate": "2026-12-07",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      }
+    ]
+  },
+  "notices": [
+    {
+      "code": "FICTIONAL_TEST_DATA",
+      "message": "Fictional integration example. Not real container tracking."
+    }
+  ]
+}

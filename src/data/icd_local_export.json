@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0",
+  "requestId": "00000000-0000-4000-8000-000000000099",
+  "generatedAt": "2026-12-10T06:05:00.000Z",
+  "container": {
+    "number": "DEMO7654321",
+    "size": "40",
+    "equipmentType": "reefer",
+    "brand": "leopard"
+  },
+  "currentShipment": {
+    "reference": "7d8c7bba25fe4e438a5261ae",
+    "flow": "icd_local_export",
+    "status": "in_progress",
+    "route": [
+      {
+        "role": "origin",
+        "name": "ICD Demo Origin"
+      },
+      {
+        "role": "via",
+        "name": "Mundra"
+      },
+      {
+        "role": "transshipment",
+        "name": "Colombo"
+      },
+      {
+        "role": "via",
+        "name": "Demo Destination Port"
+      },
+      {
+        "role": "destination",
+        "name": "ICD Demo Destination"
+      }
+    ],
+    "blNumber": "DEMO-BL-002",
+    "latestRecordedStage": {
+      "code": "RAIL_OUT_TERMINAL",
+      "label": "Rail Out - Terminal",
+      "actualDate": "2026-12-08"
+    },
+    "stages": [
+      {
+        "id": "8215f68beffcc0a8b6ee62a6",
+        "code": "SENT_TO_SHIPPER",
+        "label": "Sent to Shipper",
+        "state": "recorded",
+        "actualDate": "2026-11-20",
+        "location": "ICD Demo Origin",
+        "port": null,
+        "icd": "ICD Demo Origin",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "6112aba6a67ab1f6ef416e46",
+        "code": "GATE_IN",
+        "label": "Gate-In",
+        "state": "recorded",
+        "actualDate": "2026-11-21",
+        "location": "ICD Demo Origin",
+        "port": null,
+        "icd": "ICD Demo Origin",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "fa2b11d3c81a3bb8e4aaa365",
+        "code": "RAIL_OUT_ICD",
+        "label": "Rail Out - ICD",
+        "state": "recorded",
+        "actualDate": "2026-11-22",
+        "location": "ICD Demo Origin",
+        "port": null,
+        "icd": "ICD Demo Origin",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "e72172107f31726aacd305ac",
+        "code": "RAIL_IN_TERMINAL",
+        "label": "Rail In - Terminal",
+        "state": "recorded",
+        "actualDate": "2026-11-23",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "9dcbe221180ed7a702a4d3fe",
+        "code": "SHIPPED_ON_BOARD",
+        "label": "Shipped on Board",
+        "state": "recorded",
+        "actualDate": "2026-11-24",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": "DEMO REEFER",
+        "voyage": "R202",
+        "estimate": null
+      },
+      {
+        "id": "a72c569a915bc2be6fb14d5e",
+        "code": "TS_DISCHARGE",
+        "label": "Transshipment Discharge",
+        "state": "recorded",
+        "actualDate": "2026-11-28",
+        "location": "Colombo",
+        "port": "Colombo",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "d8b22b5f79c371877281b0b7",
+        "code": "TS_ON_BOARD",
+        "label": "Transshipment on Board",
+        "state": "recorded",
+        "actualDate": "2026-11-30",
+        "location": "Colombo",
+        "port": "Colombo",
+        "icd": null,
+        "vessel": "DEMO CONNECT",
+        "voyage": "C303",
+        "estimate": null
+      },
+      {
+        "id": "e2635857d0f5ffd9bfe14837",
+        "code": "FULL_DISCHARGE",
+        "label": "Full Discharge",
+        "state": "recorded",
+        "actualDate": "2026-12-06",
+        "location": "Demo Destination Port",
+        "port": "Demo Destination Port",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "664cf6e466ab7c5207da9d90",
+        "code": "RAIL_OUT_TERMINAL",
+        "label": "Rail Out - Terminal",
+        "state": "recorded",
+        "actualDate": "2026-12-08",
+        "location": "Demo Destination Port",
+        "port": "Demo Destination Port",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "efd8fdd93f87385988619c95",
+        "code": "RAIL_IN_ICD",
+        "label": "Rail In - ICD",
+        "state": "pending",
+        "actualDate": null,
+        "location": "ICD Demo Destination",
+        "port": null,
+        "icd": "ICD Demo Destination",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "7f42af4d2cab45c37256a745",
+        "code": "SENT_TO_CONSIGNEE",
+        "label": "Sent to Consignee",
+        "state": "pending",
+        "actualDate": null,
+        "location": "ICD Demo Destination",
+        "port": null,
+        "icd": "ICD Demo Destination",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "7b9c9fc93ad548b88b52f332",
+        "code": "EMPTY_AT_DEPOT",
+        "label": "Empty Available at Depot",
+        "state": "pending",
+        "actualDate": null,
+        "location": "ICD Demo Destination",
+        "port": null,
+        "icd": "ICD Demo Destination",
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      }
+    ]
+  },
+  "previousShipment": null,
+  "notices": [
+    {
+      "code": "FICTIONAL_TEST_DATA",
+      "message": "Fictional integration example. Not real container tracking."
+    }
+  ]
+}

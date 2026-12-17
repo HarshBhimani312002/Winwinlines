@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0",
+  "requestId": "00000000-0000-4000-8000-000000000099",
+  "generatedAt": "2026-12-10T06:05:00.000Z",
+  "container": {
+    "number": "DEMO1234567",
+    "size": "40",
+    "equipmentType": "dry",
+    "brand": "winwin"
+  },
+  "currentShipment": {
+    "reference": "7a9e13504d36c13bfc22baf0",
+    "flow": "local_export",
+    "status": "in_progress",
+    "route": [
+      {
+        "role": "origin",
+        "name": "Mundra"
+      },
+      {
+        "role": "destination",
+        "name": "Jebel Ali"
+      }
+    ],
+    "blNumber": "DEMO-BL-001",
+    "latestRecordedStage": {
+      "code": "SHIPPED_ON_BOARD",
+      "label": "Shipped on Board",
+      "actualDate": "2026-12-04"
+    },
+    "stages": [
+      {
+        "id": "0ab75e09fbfce8ec72fed211",
+        "code": "SENT_TO_SHIPPER",
+        "label": "Sent to Shipper",
+        "state": "recorded",
+        "actualDate": "2026-12-01",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "8288dc5519c489d55e48f85b",
+        "code": "GATE_IN",
+        "label": "Gate-In",
+        "state": "recorded",
+        "actualDate": "2026-12-02",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "1d6a02164a13ebf129c480d1",
+        "code": "SHIPPED_ON_BOARD",
+        "label": "Shipped on Board",
+        "state": "recorded",
+        "actualDate": "2026-12-04",
+        "location": "Mundra",
+        "port": "Mundra",
+        "icd": null,
+        "vessel": "DEMO OCEAN",
+        "voyage": "D101",
+        "estimate": null
+      },
+      {
+        "id": "7c7a78fcd1db44c52c7ade3e",
+        "code": "FULL_DISCHARGE",
+        "label": "Full Discharge",
+        "state": "pending",
+        "actualDate": null,
+        "location": "Jebel Ali",
+        "port": "Jebel Ali",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": {
+          "date": "2026-12-12",
+          "updatedAt": "2026-12-10T06:00:00Z"
+        }
+      },
+      {
+        "id": "2b5c5eb5bc8359c66b1c7347",
+        "code": "SENT_TO_CONSIGNEE",
+        "label": "Sent to Consignee",
+        "state": "pending",
+        "actualDate": null,
+        "location": "Jebel Ali",
+        "port": "Jebel Ali",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      },
+      {
+        "id": "fb3bd95a2aed860a3d325814",
+        "code": "EMPTY_AT_DEPOT",
+        "label": "Empty Available at Depot",
+        "state": "pending",
+        "actualDate": null,
+        "location": "Jebel Ali",
+        "port": "Jebel Ali",
+        "icd": null,
+        "vessel": null,
+        "voyage": null,
+        "estimate": null
+      }
+    ]
+  },
+  "previousShipment": null,
+  "notices": [
+    {
+      "code": "FICTIONAL_TEST_DATA",
+      "message": "Fictional integration example. Not real container tracking."
+    }
+  ]
+}

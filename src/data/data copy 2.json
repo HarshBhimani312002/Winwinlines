@@ -1,0 +1,393 @@
+{
+    "companyDeatils": {
+        "logo": "logo1.png",
+        "title": "WINWIN LINES LIMITED",
+        "address2": "B-801 Titanium Heights, Nr.Vodafone, House, Corporate Road, Prahladnagar, Ahmedabad, Gujarat, India, Pincode – 380051",
+        "address": "Shyam Paragon, 1st Floor, DBZ – S/61 (A), Opp. Main office of Gandhidham Muncipality, Near Rotary Bhavan, Gandhidham,",
+        "email": "info@winwinlines.com",
+        "singapore_email": "info@winwinlines.sg",
+        "contact_no": "0091-2836-237388/237366/229212",
+        "cpmpany_tagline": "WINWIN LINES is an Indian container line operator that manages fleet of containers in India and Indian sub-continent."
+    },
+    "main_slider": {
+        "slide_image": "",
+        "subTitle": "Welcome To",
+        "title": "WINWIN LINES LIMITED",
+        "desc": "WINWIN LINES LIMITED is an Indian container line operator that manages fleet of containers in India and Indian sub-continent. The Company has unique experience with effective fleet management in India, who is quick and prompt for responding to each and every customer's query."
+    },
+    "about": {
+        "image": "about.jpg",
+        "subTitle": "About Company",
+        "title": "Professional Indian container line operator",
+        "desc": [
+            {
+                "id": 1,
+                "row1": "WINWIN lines is an Indian container line operator that manages in branding fleet of containers in India and Indian sub-continent. The Company has unique experience with effective fleet management in India, who is quick and prompt for responding to each and every customer's query. We are also specialised for offering specially customised services, accurate assistance for all international trading process, saving time, efforts and of course cost too. The Company strives to provide to their customers very high standards of shipping solutions using its Global Network and well-established agents "
+            },
+            {
+                "id": 2,
+                "row2": "worldwide. In the more recent times, we work in close co-operation linking this globe to form an International Network to drive its business internationally."
+            },
+            {
+                "id": 3,
+                "row3": "  At WINWIN, we believe in deliverables and our Endeavour is to continue the journey to keep getting better and deliver the best to our Clients, Vendors and Employees.  "
+            },
+            {
+                "id": 4,
+                "row4": "We are ably supported by our Core-team of Senior Managers and Staff in all offices in India and abroad. Coming together is the beginning, staying together is the progress and working together is the success and we firmly believe in ONE SPIRIT, ONE TEAM AND ONE WIN."
+            }
+        ] 
+    },
+    "about2": {
+        "image": "about.jpg",
+        "subTitle": "About Company",
+        "title": "Professional Indian container line operator",
+        "desc": [
+            {
+                "id": 1,
+                "row1": "WINWIN LINES is an Indian container line operator that manages fleet of containers in India and Indian sub-continent. We have a unique experience with effective fleet management in India, who is quick and prompt in responding to every customer query. we are also specialised in offering customised services, accurate assistance for all international trading process, saving time, efforts and cost. The Company strives to provide to their customers very high standards of shipping solutions using its Global Network and well-established agents worldwide. In recent times, we work in close co-operation linking this globe to form an International Network to drive its business internationally."
+            },
+            {
+                "id": 2,
+                "row2": "WINWIN LINES, was born from a deep desire of the Promoters to create value for our clients."
+            },
+            {
+                "id": 3,
+                "row3": " At WINWIN, we believe in deliverables and our Endeavour is to continue the journey to keep getting better and deliver the best to our Clients, Vendors and Employees. "
+            },
+            {
+                "id": 4,
+                "row4": "We are ably supported by our Core-team of Senior Managers and Staff in all offices in India and abroad."
+            },
+            {
+                "id": 5,
+                "row5": "Coming together is the beginning, staying together is the progress and working together is the success and we firmly believe in ONE SPIRIT, ONE TEAM AND ONE WIN."
+            }
+        ]
+    },
+    "services": {
+        "image": "",
+        "subtitle": "Our Services",
+        "title": "We Provide Exclusive Service For Container Line",
+        "desc": " At WINWIN, we believe in deliverables and our Endeavour is to continue the journey to keep getting better and deliver the best to our Clients, Vendors and Employees. ",
+        "services_cat": [
+            {
+                "id": 1,
+                "image": "services.jpg",
+                "title": "LINER CONTAINERS",
+                "desc": "We are the agents for some of the renowned container lines providing services to Europe, Middle East, Indian Sub-Continent Ports (ISC) and South East Asian port. We have 20’, 40’ and reefer containers available in our inventory."
+            },
+            {
+                "id": 2,
+                "image": "services3.jpg",
+                "title": "REEFER CONTAINERS",
+                "desc": "We have got well maintained reefer containers which are being used to carry fresh vegetables, meat, sea food and fruits."
+            },
+            {
+                "id": 3,
+                "image": "services5.jpg",
+                "title": "CONTAINER SALE & PURCHASE",
+                "desc": "We have buyers and sellers in our panel for those who are interested in purchasing and selling dry and reefer containers at Mundra. We are involved in buying and selling Our principals' containers at attractive price."
+            },
+            {
+                "id": 4,
+                "image": "services6.jpg",
+                "title": "ISO TANK CONTAINERS",
+                "desc": "Our principals' have a fleet of ISO TANK CONTAINERS of various capacity ranging from 21000 liters to 25000 liters to carry hazardous and non-hazardous cargoes from India to Taiwan, China, Malaysia, Sri Lanka, Philippines, Indonesia, Japan, Australia, Korea, Vietnam, Pakistan and Hong Kong."
+            }
+        ]
+    },
+    "network": [
+        {
+            "id": 1,
+            "name": "AHMEDABAD"
+        },
+        {
+            "id": 2,
+            "name": "GANDHIDHAM"
+        },
+        {
+            "id": 3,
+            "name": "NEW DELHI"
+        },
+        {
+            "id": 4,
+            "name": "HAZIRA(BARODA,ANKLESHWAR)"
+        },
+        {
+            "id": 5,
+            "name": "LUDHIANA"
+        },
+        {
+            "id": 6,
+            "name": "KOLKATA"
+        },
+        {
+            "id": 7,
+            "name": "MUMBAI"
+        },
+        {
+            "id": 8,
+            "name": "COCHIN"
+        },
+        {
+            "id": 9,
+            "name": "JAIPUR"
+        },
+        {
+            "id": 10,
+            "name": "VISAKHAPATNAM"
+        },
+        {
+            "id": 12,
+            "name": "NAGPUR"
+        },
+        {
+            "id": 13,
+            "name": "CHENNAI"
+        },
+        {
+            "id": 14,
+            "name": "HYDERABAD"
+        },
+        {
+            "id": 15,
+            "name": "TUTICORIN"
+        }
+    ],
+    "career": {
+        "image": "",
+        "subtitle": "",
+        "title": "",
+        "desc": [
+            {
+                "id": 1,
+                "row1": "WINWIN LINES is one of the fastest growing industry of today. We need dynamic professionals who are ready to match this pace. If you are a keen observer and have an eye for detail, WINWIN LINES is the place for you."
+            },
+            {
+                "id": 2,
+                "row1": "Ethics is at the core of our organization. Needless to say, we expect the same from our employees."
+            },
+            {
+                "id": 3,
+                "row1": "If you think you are a dynamic professional with a vision for growth, having a desire for job satisfaction and wants to contribute to the society, WINWIN LINES is rightly to provide you with a fantastic platform where you can exceed your boundaries with a team of like minded people."
+            },
+            {
+                "id": 4,
+                "row1": ""
+            }
+        ]
+    },
+    "directors": {
+        "team": [ 
+            {
+                "id": 1,
+                "image": "2.jpg",
+                "profile": "team2.png",
+                "name": "Mr.Edwin Alexander",
+                "post": "Managing Director",
+                "route": "/edwin-alexander",
+                "about": [
+                    {
+                        "id": 1, 
+                        "row": "Mr.Edwin Alexander is a Whole Time Director of our Company. He holds a bachelor’s degree in commerce from Saurashtra University, Rajkot. He has completed a certification course in information technology, UNIX, C and C++ and also holds a diploma in software technology from CMC Limited. He has around 15 years of experience in logistics industry and is responsible for providing direction to internal teams,managing cross-functional work culture, strengthening organizational diversity, increasing operational productivity, management of accounts and costing and enhancing employee satisfaction and level of engagement. He has been associated with our Company in the capacity of Director since incorporation in 2014."
+                    },
+                    {
+                        "id": 2,
+                        "row": ""
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "image": "3.jpg",
+                "profile": "team3.png",
+                "name": "Mr.Moncy George",
+                "post": "Chairman and Whole Time Director.",
+                "route": "/moncy-george",
+                "about":[
+                    {
+                        "id": 1, 
+                        "row": "Moncy George Puthenpurackal is the Whole Time Director and Vice Chairman of our Company. He holds a bachelor’s degree in commerce from University of Kerala. He has around 25 years of experience in logistics industry and is responsible for the handling the day-to-day affairs of our Company and supervision of the wok of the sales and marketing teams across the country. He has been associated with our Company in the capacity of Director since incorporation in 2014."
+                    },
+                    {
+                        "id": 2,
+                        "row": ""
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "image": "4.jpg",
+                "profile": "team4.png",
+                "name": "Mr. Niraj Israni",
+                "post": "Whole Time Director.",
+                "route": "/niraj-israni",
+                "about": [
+                    {
+                        "id": 1, 
+                        "row": "Niraj Ashok Israni is the Whole Time Director of our Company. He holds a bachelor’s degree in Science (Chemistry) from Gujarat University, Ahmedabad. He has around 15 years of experience in administration and market development in the logistic industry which includes NVOCC, freight forwarding, specials, reefers & Tanks. He heads the marketing team and is responsible for supervision & enhancing sales performance for all branches across the country viz Kandla, Mundra, Ahmedabad, Hazira, Pipavav, Delhi, Ludhiana, Cochin, Kolkata and Mumbai. He has been associated with our Company in the capacity of Director since January 6, 2015."
+                    },
+                    {
+                        "id": 2,
+                        "row": ""
+                    }
+                ]
+            }
+        ]
+    },
+    "indiaNetwork": [
+        {
+            "id": 1,
+            "city": "GANDHIDHAM",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Shyam Paragon 1st Floor, DBZ – S/61 (A), Opp. Main office of Gandhidham Muncipality, Near Rotary Bhavan, Gandhidham,",
+            "tel": "0091-2836-237388/237366/229212",
+            "mobile": "",
+            "email": "info@winwinmaritime.com",
+            "weblink": "www.winwinmaritime.com"
+        },
+        {
+            "id": 2,
+            "city": "AHMEDABAD",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "B-801, 802, Titanium Heights, Opp. Vodafone House, Corporate Road, Prahaladnagar, Makarba, Ahmedabad – 380015.",
+            "tel": "079-40049026",
+            "mobile": "+91 7575808513",
+            "email": "bmahd@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 3,
+            "city": "NEW DELHI",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "610 ,6th floor, DLF Prime Tower,Okhla Phase-1. New Delhi , 110020",
+            "tel": "",
+            "mobile": "+91 7043499240",
+            "email": "Delhi@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 4,
+            "city": "HAZIRA (BARODA,ANKLESHWAR)",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "509,5thFloor,Center Point-Building R.C.Dutt Road Alkapuri,Vadodara,Gujarat",
+            "tel": "",
+            "mobile": "+91 7575001470 / +91 9974008258",
+            "email": "hazira@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 5,
+            "city": "LUDHIANA",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "02nd  Floor, Dhamija Tower, SCO 14-15, Phase -3, Urban Estate, Dhandari Kalan, Jamalpur, Ludhiana- 141010",
+            "tel": "",
+            "mobile": "+91 97795 33207",
+            "email": "ludhiana@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 6,
+            "city": "KOLKATA",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Diamond Chamber, 3rd Floor, Chamber no 3 M , Block 14 , Chowringhee Lane, Kolkata - 700016",
+            "tel": "",
+            "mobile": "+91 98315 72603",
+            "email": "kolkata@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 7,
+            "city": "MUMBAI",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Office No. 307, L&T , Grand Central Mall, Towar NO.2, Sector 40, Seawoods, Navi Mumbai 400706",
+            "tel": "",
+            "mobile": "+91 8591787734",
+            "email": "mumbai@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 8,
+            "city": "COCHIN",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Thaliath Building, Opp. MATHER ORCHARD, 1st Floor, Door No. 27/2650, Vidyanagar, Kadavantra, Ernakulam (COCHIN), PIN: 682020",
+            "tel": "",
+            "mobile": "+91 7575007993",
+            "email": "cochin@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 9,
+            "city": "JAIPUR",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "MALL OF JAIPUR, Office no.714, 7th Floor, Gandhi Path, Vaishali Nagar, Jaipur-302021",
+            "tel": "",
+            "mobile": "+91 7575808486",
+            "email": "jaipur@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 10,
+            "city": "VISAKHAPATNAM",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "T-7, 3rd Floor, Landmark Building, Sampath Vinayka Temple Road, Waltair Uplands, Visakhapatnam-530003",
+            "tel": "",
+            "mobile": "+91 7575808145",
+            "email": "vizag@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 11,
+            "city": "NAGPUR",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Line No 03,Pragati Colony Bhandara,Nagpur, Maharashtra - 441905",
+            "tel": "",
+            "mobile": "+91 7575808219",
+            "email": "nagpur@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 12,
+            "city": "CHENNAI",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "Office No : 43, Real Enclave 4th Floor, Josier Street, Nungambakkam, Chennai (Tamilnadu) – 600034.",
+            "tel": "",
+            "mobile": "+91 7043552738",
+            "email": "chennai@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 13,
+            "city": "HYDERABAD",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "H.No : 6/8 , Sai Ramnagar Colony, 3rd Floor,West Marredpally, Secunderabad - Telangana - 500026",
+            "tel": "",
+            "mobile": "+91 7043497604",
+            "email": "docshyd@winwinmaritime.com",
+            "weblink": ""
+        },
+        {
+            "id": 14,
+            "city": "TUTICORIN",
+            "compname": "WINWIN MARITIME LIMITED",
+            "address": "C/O : Super Trade Couriers (Abhishek Associates), No : 85, B/5/5, Chidambaram Nagar Main Road Tuticorin - 628008",
+            "tel": "",
+            "mobile": "+91 7043481753",
+            "email": "tuticorin@winwinmaritime.com",
+            "weblink": ""
+        }
+    ],
+    "subsidiaries": [
+        {
+            "id": 1,
+            "name": "Winwin Lines Pte Ltd",
+            "address": "7500A BEACH ROAD #14-302 THE PLAZA SINGAPORE - 199591"
+        },
+        {
+            "id": 2,
+            "name": "Winwin Agency Holdings Pte Ltd",
+            "address": "7500A BEACH ROAD #14-302 THE PLAZA SINGAPORE - 199591"
+        }
+    ]
+}
