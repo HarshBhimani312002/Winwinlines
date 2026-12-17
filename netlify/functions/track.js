@@ -18,7 +18,7 @@ exports.handler = async function (event) {
     method: "GET",
     headers: {
       Accept: "application/json",
-      Authorization: `Bearer ${key}`,
+      // Authorization: `Bearer ${key}`,
       "x-api-key": key,
     },
   };

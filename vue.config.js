@@ -11,7 +11,7 @@ module.exports = {
         changeOrigin: true,
         secure: true,
         headers: {
-          Authorization: `Bearer ${key}`,
+          // Authorization: `Bearer ${key}`,
           "x-api-key": key,
         },
       },
